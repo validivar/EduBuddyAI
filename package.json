@@ -1,0 +1,13 @@
+{
+  "dependencies": {
+    "css": "^3.0.0",
+    "db": "^6.0.3",
+    "figma": "^0.0.1",
+    "html": "^1.0.0",
+    "javascript": "^1.0.0",
+    "node.js": "^0.0.1-security",
+    "react": "^19.2.3",
+    "vector": "^0.0.4",
+    "vercel": "^32.3.0"
+  }
+}
